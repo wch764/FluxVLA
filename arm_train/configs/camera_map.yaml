@@ -1,0 +1,6 @@
+cameras:
+  head: observation.images.ego_view
+  chest: observation.images.chest_view
+  left_wrist: observation.images.left_wrist
+  right_wrist: observation.images.right_wrist
+

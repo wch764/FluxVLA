@@ -53,6 +53,9 @@ out/
 work_dirs/
 work_dirs
 
+# Ignore local training datasets
+train_data/
+
 # Ignore checkpoints folder contents but keep the folder
 checkpoints/*
 !checkpoints/.gitkeep

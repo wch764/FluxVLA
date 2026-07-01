@@ -1,0 +1,26 @@
+{
+  "schema_version": "arm_annotator_config_v1",
+  "fps": 50.0,
+  "video_keys": [
+    "observation.images.chest_view",
+    "observation.images.ego_view",
+    "observation.images.left_wrist",
+    "observation.images.right_wrist"
+  ],
+  "primary_video_key": "observation.images.chest_view",
+  "window_size": 5,
+  "sampling": {
+    "mode": "fixed_gap",
+    "fixed_gap_seconds": 1.0,
+    "shared_random_gap_seconds": [
+      0.5,
+      2.0
+    ],
+    "independent_random_gap_seconds": [
+      0.5,
+      2.0
+    ],
+    "samples_per_episode": 20,
+    "seed": 42
+  }
+}

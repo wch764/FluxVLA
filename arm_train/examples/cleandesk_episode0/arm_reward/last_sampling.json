@@ -1,0 +1,19 @@
+{
+  "schema_version": "arm_sampling_run_v1",
+  "mode": "fixed_gap",
+  "fixed_gap_seconds": 1.0,
+  "shared_random_gap_seconds": [
+    0.5,
+    2.0
+  ],
+  "independent_random_gap_seconds": [
+    0.5,
+    2.0
+  ],
+  "samples_per_episode": 20,
+  "seed": 42,
+  "overwrite": false,
+  "per_chunk_counts": {
+    "chunk-000": 1100
+  }
+}

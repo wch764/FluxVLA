@@ -1,0 +1,43 @@
+data:
+  root: train_data/cleandesk
+  annotation_path: null
+  manifest_path: arm_train/work_dirs/debug_manifest.jsonl
+  camera_map_path: arm_train/configs/camera_map.yaml
+  logical_cameras: ["head", "chest", "left_wrist", "right_wrist"]
+  image_size: 224
+  include_uncertain: false
+  default_task: "clean the desk"
+
+model:
+  clip_model_path: ./checkpoints/clip-vit-base-patch32
+  hidden_dim: 128
+  transformer_layers: 1
+  transformer_heads: 4
+  dropout: 0.1
+  freeze_clip: true
+  max_frames: 5
+  debug_random_init: false
+
+train:
+  work_dir: arm_train/work_dirs/debug_overfit
+  seed: 0
+  device: cuda
+  precision: fp32
+  max_steps: 20
+  batch_size: 4
+  eval_batch_size: 4
+  num_workers: 0
+  learning_rate: 0.0001
+  weight_decay: 0.01
+  warmup_steps: 2
+  grad_clip_norm: 1.0
+  success_weight: 1.0
+  focal_alpha: 0.25
+  focal_gamma: 2.0
+  val_fraction: 0.2
+  debug_overfit: true
+  allow_empty_val: true
+  log_interval: 1
+  save_interval: 20
+  val_interval: 1000
+

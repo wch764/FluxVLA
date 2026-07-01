@@ -1,0 +1,48 @@
+dataset:
+  dataset_root: "/train_data/cleandesk"
+  annotation_path: "/train_data/cleandesk/arm_reward/exports/arm_interval_labels.labeled.jsonl"
+  episode_manifest_path: "/train_data/cleandesk/arm_video_manifest.jsonl"
+  camera_names: ["head", "chest", "left_wrist", "right_wrist"]
+  image_size: 224
+  task_default: "clean the desk"
+  include_uncertain: false
+  split_mode: "auto"
+  allow_single_episode_debug: true
+
+debug:
+  overfit_single_episode: true
+  allow_empty_val: true
+  min_samples_warning_threshold: 50
+
+model:
+  clip_model_path: "./checkpoints/clip-vit-base-patch32"
+  freeze_clip: true
+  hidden_dim: 512
+  temporal_layers: 4
+  temporal_heads: 8
+  dropout: 0.1
+  fusion: "mean"
+  max_frames: 5
+  debug_random_init: false
+
+train:
+  batch_size: 4
+  eval_batch_size: 4
+  num_workers: 0
+  epochs: 5
+  max_steps: 20
+  lr: 5.0e-5
+  weight_decay: 1.0e-3
+  warmup_steps: 100
+  lambda_interval: 1.0
+  lambda_success: 1.0
+  focal_gamma: 2.0
+  focal_alpha: 2.0
+  precision: "fp16"
+  device: "auto"
+  save_every_steps: 20
+  val_fraction: 0.2
+  log_interval: 1
+  val_interval: 1000
+
+work_dir: "./arm_train/work_dirs/g1_video_only_debug"

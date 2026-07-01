@@ -1,0 +1,168 @@
+{
+  "file": "data/chunk-000/episode_000000.parquet",
+  "num_rows": 2792,
+  "num_row_groups": 1,
+  "created_by": "parquet-cpp-arrow version 23.0.1",
+  "columns": [
+    {
+      "name": "observation.state",
+      "type": "list<element: double>",
+      "nullable": true
+    },
+    {
+      "name": "observation.eef_state",
+      "type": "list<element: double>",
+      "nullable": true
+    },
+    {
+      "name": "action.wbc",
+      "type": "list<element: double>",
+      "nullable": true
+    },
+    {
+      "name": "action.target_q",
+      "type": "list<element: double>",
+      "nullable": true
+    },
+    {
+      "name": "observation.root_orientation",
+      "type": "list<element: double>",
+      "nullable": true
+    },
+    {
+      "name": "observation.projected_gravity",
+      "type": "list<element: double>",
+      "nullable": true
+    },
+    {
+      "name": "observation.cpp_rotation_offset",
+      "type": "list<element: double>",
+      "nullable": true
+    },
+    {
+      "name": "observation.init_base_quat",
+      "type": "list<element: double>",
+      "nullable": true
+    },
+    {
+      "name": "teleop.delta_heading",
+      "type": "double",
+      "nullable": true
+    },
+    {
+      "name": "action.motion_token",
+      "type": "list<element: double>",
+      "nullable": true
+    },
+    {
+      "name": "teleop.smpl_joints",
+      "type": "list<element: float>",
+      "nullable": true
+    },
+    {
+      "name": "teleop.smpl_pose",
+      "type": "list<element: float>",
+      "nullable": true
+    },
+    {
+      "name": "teleop.body_quat_w",
+      "type": "list<element: float>",
+      "nullable": true
+    },
+    {
+      "name": "teleop.target_body_orientation",
+      "type": "list<element: float>",
+      "nullable": true
+    },
+    {
+      "name": "teleop.left_hand_joints",
+      "type": "list<element: float>",
+      "nullable": true
+    },
+    {
+      "name": "teleop.right_hand_joints",
+      "type": "list<element: float>",
+      "nullable": true
+    },
+    {
+      "name": "teleop.smpl_frame_index",
+      "type": "int64",
+      "nullable": true
+    },
+    {
+      "name": "teleop.left_wrist_joints",
+      "type": "list<element: float>",
+      "nullable": true
+    },
+    {
+      "name": "teleop.right_wrist_joints",
+      "type": "list<element: float>",
+      "nullable": true
+    },
+    {
+      "name": "teleop.stream_mode",
+      "type": "int32",
+      "nullable": true
+    },
+    {
+      "name": "teleop.planner_mode",
+      "type": "int32",
+      "nullable": true
+    },
+    {
+      "name": "teleop.planner_movement",
+      "type": "list<element: float>",
+      "nullable": true
+    },
+    {
+      "name": "teleop.planner_facing",
+      "type": "list<element: float>",
+      "nullable": true
+    },
+    {
+      "name": "teleop.planner_speed",
+      "type": "float",
+      "nullable": true
+    },
+    {
+      "name": "teleop.planner_height",
+      "type": "float",
+      "nullable": true
+    },
+    {
+      "name": "teleop.vr_3pt_position",
+      "type": "list<element: float>",
+      "nullable": true
+    },
+    {
+      "name": "teleop.vr_3pt_orientation",
+      "type": "list<element: float>",
+      "nullable": true
+    },
+    {
+      "name": "timestamp",
+      "type": "double",
+      "nullable": true
+    },
+    {
+      "name": "frame_index",
+      "type": "int64",
+      "nullable": true
+    },
+    {
+      "name": "episode_index",
+      "type": "int64",
+      "nullable": true
+    },
+    {
+      "name": "index",
+      "type": "int64",
+      "nullable": true
+    },
+    {
+      "name": "task_index",
+      "type": "int64",
+      "nullable": true
+    }
+  ]
+}
